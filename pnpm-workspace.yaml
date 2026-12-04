@@ -1,0 +1,2 @@
+minimumReleaseAgeExclude:
+  - '@d3labs-io/ui-library@0.1.0'

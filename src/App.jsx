@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Badge, Button, Input } from '@d3labs/ui-library';
+import { Badge, Button, Input } from '@d3labs-io/ui-library';
 
 function App() {
   const [submitted, setSubmitted] = useState(false);

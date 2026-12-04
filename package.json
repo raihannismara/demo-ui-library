@@ -10,7 +10,7 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "@d3labs/ui-library": "file:../d3labs-ui-library-0.1.0.tgz",
+    "@d3labs-io/ui-library": "^0.1.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },

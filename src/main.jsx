@@ -3,7 +3,7 @@ import { createRoot } from 'react-dom/client';
 
 import App from './App.jsx';
 
-import '@d3labs/ui-library/styles.css';
+import '@d3labs-io/ui-library/styles.css';
 
 createRoot(document.getElementById('root')).render(
   <StrictMode>
